@@ -29,9 +29,11 @@ const TopBar = () => {
         </button>
         <button
           onClick={toggle}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700"
+          aria-label="Toggle light and dark mode"
+          className="flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-primary dark:border-slate-700"
         >
           {darkMode ? <Sun className="h-4 w-4 text-accent" /> : <Moon className="h-4 w-4 text-primary" />}
+          <span>{darkMode ? 'Light' : 'Dark'}</span>
         </button>
       </div>
     </header>
