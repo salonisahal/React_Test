@@ -2,7 +2,7 @@ import type { Review } from '../types'
 import Rating from './Rating'
 
 const ReviewCard = ({ review }: { review: Review }) => (
-  <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm">
+  <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-dark-surface">
     <div className="flex items-center justify-between">
       <div>
         <p className="text-sm font-semibold text-primary">{review.name}</p>

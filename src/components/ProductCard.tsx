@@ -13,7 +13,7 @@ const ProductCard = ({ product }: { product: Product }) => {
   const price = product.price * (1 - product.discount / 100)
 
   return (
-    <div className="group flex h-full flex-col rounded-2xl border border-slate-100 bg-surface p-4 shadow-soft transition hover:-translate-y-1">
+    <div className="group flex h-full flex-col rounded-2xl border border-slate-100 bg-surface p-4 shadow-soft transition hover:-translate-y-1 dark:border-slate-800 dark:bg-dark-surface">
       <div
         className="relative cursor-pointer"
         onClick={() => navigate(`/products/${product.id}`)}
@@ -58,7 +58,7 @@ const ProductCard = ({ product }: { product: Product }) => {
             className={`rounded-full border px-3 py-2 text-xs font-semibold transition ${
               isSaved(product.id)
                 ? 'border-accent text-accent'
-                : 'border-slate-200 text-muted hover:border-primary hover:text-primary'
+                : 'border-slate-200 text-muted hover:border-primary hover:text-primary dark:border-slate-700'
             }`}
           >
             <Heart className={`h-4 w-4 ${isSaved(product.id) ? 'fill-accent' : ''}`} />

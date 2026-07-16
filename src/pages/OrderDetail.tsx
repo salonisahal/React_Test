@@ -17,7 +17,7 @@ const OrderDetail = () => {
   return (
     <div className="mx-auto max-w-5xl space-y-6 px-6 py-10">
       <SectionHeader title={`Order ${order.number}`} description={`Status: ${order.status}`} action={<Button variant="outline" onClick={() => navigate(-1)}>Back</Button>} />
-      <div className="rounded-2xl border border-slate-100 bg-white p-6 shadow-soft">
+      <div className="rounded-2xl border border-slate-100 bg-white p-6 shadow-soft dark:border-slate-800 dark:bg-dark-surface">
         <div className="flex flex-wrap items-center justify-between gap-4 text-sm text-muted">
           <span>Placed on {order.date}</span>
           <span>{order.payment}</span>
@@ -28,7 +28,7 @@ const OrderDetail = () => {
             const product = products.find((productItem) => productItem.id === item.productId)
             if (!product) return null
             return (
-              <div key={item.productId} className="flex items-center gap-4 rounded-xl border border-slate-100 p-4">
+              <div key={item.productId} className="flex items-center gap-4 rounded-xl border border-slate-100 p-4 dark:border-slate-800">
                 <img src={product.images[0]} alt={product.title} className="h-16 w-16 rounded-lg object-cover" />
                 <div className="flex-1">
                   <p className="text-sm font-semibold text-primary">{product.title}</p>

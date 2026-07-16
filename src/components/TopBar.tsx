@@ -9,7 +9,7 @@ const TopBar = () => {
   const navigate = useNavigate()
 
   return (
-    <header className="flex items-center justify-between gap-4 border-b border-slate-100 bg-white px-6 py-4">
+    <header className="flex items-center justify-between gap-4 border-b border-slate-100 bg-white px-6 py-4 dark:border-slate-800 dark:bg-dark-surface">
       <div>
         <p className="text-xs uppercase tracking-[0.2em] text-muted">Modern e-commerce</p>
         <h1 className="text-xl font-semibold text-primary">Discover your next essential</h1>
@@ -17,7 +17,7 @@ const TopBar = () => {
       <div className="flex items-center gap-3">
         <button
           onClick={() => navigate('/cart')}
-          className="relative flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-primary"
+          className="relative flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-primary dark:border-slate-700"
         >
           <ShoppingCart className="h-4 w-4" />
           Cart
@@ -29,7 +29,7 @@ const TopBar = () => {
         </button>
         <button
           onClick={toggle}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200"
+          className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700"
         >
           {darkMode ? <Sun className="h-4 w-4 text-accent" /> : <Moon className="h-4 w-4 text-primary" />}
         </button>

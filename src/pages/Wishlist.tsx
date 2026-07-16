@@ -29,7 +29,7 @@ const Wishlist = () => {
         value={search}
         onChange={(event) => setSearch(event.target.value)}
         placeholder="Search wishlist"
-        className="w-full rounded-full border border-slate-200 px-4 py-2 text-sm"
+        className="w-full rounded-full border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface"
       />
       {filtered.length === 0 ? (
         <EmptyState
@@ -40,7 +40,7 @@ const Wishlist = () => {
       ) : (
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {filtered.map((product) => (
-            <div key={product.id} className="rounded-2xl border border-slate-100 bg-white p-4 shadow-soft">
+            <div key={product.id} className="rounded-2xl border border-slate-100 bg-white p-4 shadow-soft dark:border-slate-800 dark:bg-dark-surface">
               <img src={product.images[0]} alt={product.title} className="h-40 w-full rounded-xl object-cover" />
               <div className="mt-4 space-y-2">
                 <p className="text-sm font-semibold text-primary">{product.title}</p>

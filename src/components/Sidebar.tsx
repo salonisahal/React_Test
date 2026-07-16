@@ -11,7 +11,7 @@ const navItems = [
 ]
 
 const Sidebar = () => (
-  <aside className="hidden h-screen w-64 flex-col border-r border-slate-100 bg-white p-6 lg:flex">
+  <aside className="hidden h-screen w-64 flex-col border-r border-slate-100 bg-white p-6 dark:border-slate-800 dark:bg-dark-surface lg:flex">
     <div className="text-xl font-bold text-primary">NovaMarket</div>
     <nav className="mt-8 flex flex-1 flex-col gap-2">
       {navItems.map((item) => {
@@ -22,7 +22,7 @@ const Sidebar = () => (
             to={item.to}
             className={({ isActive }) =>
               `flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold transition ${
-                isActive ? 'bg-primary text-white' : 'text-muted hover:bg-slate-50'
+                isActive ? 'bg-primary text-white' : 'text-muted hover:bg-slate-50 dark:hover:bg-slate-800'
               }`
             }
           >
@@ -32,7 +32,7 @@ const Sidebar = () => (
         )
       })}
     </nav>
-    <div className="rounded-2xl bg-slate-50 p-4 text-xs text-muted">
+    <div className="rounded-2xl bg-slate-50 p-4 text-xs text-muted dark:bg-slate-900">
       Premium support 24/7 · hello@novamarket.com
     </div>
   </aside>

@@ -4,7 +4,7 @@ import TopBar from './components/TopBar'
 import Footer from './components/Footer'
 
 const App = () => (
-  <div className="flex min-h-screen bg-background">
+  <div className="flex min-h-screen bg-background dark:bg-dark-surface">
     <Sidebar />
     <div className="flex flex-1 flex-col">
       <TopBar />

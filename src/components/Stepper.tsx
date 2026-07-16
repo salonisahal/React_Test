@@ -9,13 +9,13 @@ const Stepper = ({ steps, active }: StepperProps) => (
       <div key={step} className="flex items-center gap-2">
         <div
           className={`flex h-8 w-8 items-center justify-center rounded-full text-xs font-semibold ${
-            index <= active ? 'bg-primary text-white' : 'bg-slate-100 text-muted'
+            index <= active ? 'bg-primary text-white' : 'bg-slate-100 text-muted dark:bg-slate-800'
           }`}
         >
           {index + 1}
         </div>
         <span className={`text-sm ${index <= active ? 'text-primary' : 'text-muted'}`}>{step}</span>
-        {index < steps.length - 1 && <div className="h-px w-8 bg-slate-200" />}
+        {index < steps.length - 1 && <div className="h-px w-8 bg-slate-200 dark:bg-slate-700" />}
       </div>
     ))}
   </div>

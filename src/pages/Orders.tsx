@@ -13,14 +13,14 @@ const Orders = () => {
           <div
             key={order.id}
             onClick={() => navigate(`/orders/${order.id}`)}
-            className="cursor-pointer rounded-2xl border border-slate-100 bg-white p-5 shadow-soft transition hover:-translate-y-1"
+            className="cursor-pointer rounded-2xl border border-slate-100 bg-white p-5 shadow-soft transition hover:-translate-y-1 dark:border-slate-800 dark:bg-dark-surface"
           >
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <p className="text-sm font-semibold text-primary">Order {order.number}</p>
                 <p className="text-xs text-muted">Placed on {order.date}</p>
               </div>
-              <span className="rounded-full bg-slate-50 px-3 py-1 text-xs font-semibold text-primary">
+              <span className="rounded-full bg-slate-50 px-3 py-1 text-xs font-semibold text-primary dark:bg-slate-900">
                 {order.status}
               </span>
             </div>

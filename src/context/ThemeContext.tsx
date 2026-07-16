@@ -9,7 +9,7 @@ type ThemeContextValue = {
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined)
 
 export const ThemeProvider = ({ children }: { children: React.ReactNode }) => {
-  const [darkMode, setDarkMode] = useLocalStorage<boolean>('dark-mode', false)
+  const [darkMode, setDarkMode] = useLocalStorage<boolean>('dark-mode', true)
 
   useEffect(() => {
     const root = window.document.documentElement

@@ -21,7 +21,7 @@ const FilterPanel = ({
   onBrandToggle,
   onPriceChange,
 }: FilterPanelProps) => (
-  <div className="space-y-6 rounded-2xl border border-slate-100 bg-white p-5 shadow-soft">
+  <div className="space-y-6 rounded-2xl border border-slate-100 bg-white p-5 shadow-soft dark:border-slate-800 dark:bg-dark-surface">
     <div>
       <h3 className="text-sm font-semibold text-primary">Categories</h3>
       <div className="mt-3 space-y-2">

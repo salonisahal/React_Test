@@ -32,27 +32,27 @@ const Checkout = () => {
       <SectionHeader title="Checkout" description="Complete your purchase in just a few steps." />
       <Stepper steps={steps} active={step} />
       <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
-        <div className="space-y-6 rounded-2xl border border-slate-100 bg-white p-6 shadow-soft">
+        <div className="space-y-6 rounded-2xl border border-slate-100 bg-white p-6 shadow-soft dark:border-slate-800 dark:bg-dark-surface">
           {step === 0 && (
             <div className="space-y-4">
               <h3 className="text-lg font-semibold text-primary">Delivery address</h3>
               <div className="grid gap-4 md:grid-cols-2">
-                <input placeholder="Full name" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
-                <input placeholder="Phone number" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
-                <input placeholder="Street address" className="md:col-span-2 rounded-xl border border-slate-200 px-4 py-2 text-sm" />
-                <input placeholder="City" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
-                <input placeholder="Postal code" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
+                <input placeholder="Full name" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
+                <input placeholder="Phone number" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
+                <input placeholder="Street address" className="md:col-span-2 rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
+                <input placeholder="City" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
+                <input placeholder="Postal code" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
               </div>
             </div>
           )}
           {step === 1 && (
             <div className="space-y-4">
               <h3 className="text-lg font-semibold text-primary">Shipping options</h3>
-              <label className="flex items-center justify-between rounded-xl border border-slate-200 px-4 py-3 text-sm">
+              <label className="flex items-center justify-between rounded-xl border border-slate-200 px-4 py-3 text-sm dark:border-slate-700 dark:bg-dark-surface">
                 <span>Express delivery (2-3 days)</span>
                 <span className="font-semibold text-primary">$18.00</span>
               </label>
-              <label className="flex items-center justify-between rounded-xl border border-slate-200 px-4 py-3 text-sm">
+              <label className="flex items-center justify-between rounded-xl border border-slate-200 px-4 py-3 text-sm dark:border-slate-700 dark:bg-dark-surface">
                 <span>Standard delivery (4-6 days)</span>
                 <span className="font-semibold text-primary">$9.00</span>
               </label>
@@ -62,11 +62,11 @@ const Checkout = () => {
             <div className="space-y-4">
               <h3 className="text-lg font-semibold text-primary">Payment method</h3>
               <div className="grid gap-4">
-                <input placeholder="Card holder name" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
-                <input placeholder="Card number" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
+                <input placeholder="Card holder name" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
+                <input placeholder="Card number" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
                 <div className="grid gap-4 md:grid-cols-2">
-                  <input placeholder="Expiry" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
-                  <input placeholder="CVV" className="rounded-xl border border-slate-200 px-4 py-2 text-sm" />
+                  <input placeholder="Expiry" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
+                  <input placeholder="CVV" className="rounded-xl border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface" />
                 </div>
               </div>
             </div>
@@ -75,7 +75,7 @@ const Checkout = () => {
             <div className="space-y-4">
               <h3 className="text-lg font-semibold text-primary">Review order</h3>
               <p className="text-sm text-muted">Please confirm your order details before placing the order.</p>
-              <div className="rounded-xl bg-slate-50 p-4 text-sm text-muted">
+              <div className="rounded-xl bg-slate-50 p-4 text-sm text-muted dark:bg-slate-900">
                 Estimated delivery: 2-4 business days · Payment method: Visa ending 3481
               </div>
             </div>

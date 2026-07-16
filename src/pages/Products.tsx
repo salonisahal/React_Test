@@ -77,13 +77,13 @@ const Products = () => {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setView('grid')}
-              className={`rounded-full border px-3 py-2 ${view === 'grid' ? 'border-primary text-primary' : 'border-slate-200 text-muted'}`}
+              className={`rounded-full border px-3 py-2 ${view === 'grid' ? 'border-primary text-primary' : 'border-slate-200 text-muted dark:border-slate-700'}`}
             >
               <Grid2x2 className="h-4 w-4" />
             </button>
             <button
               onClick={() => setView('list')}
-              className={`rounded-full border px-3 py-2 ${view === 'list' ? 'border-primary text-primary' : 'border-slate-200 text-muted'}`}
+              className={`rounded-full border px-3 py-2 ${view === 'list' ? 'border-primary text-primary' : 'border-slate-200 text-muted dark:border-slate-700'}`}
             >
               <List className="h-4 w-4" />
             </button>
@@ -128,7 +128,7 @@ const Products = () => {
           )}
 
           {!loading && pageItems.length === 0 && (
-            <div className="rounded-2xl border border-dashed border-slate-200 p-10 text-center text-sm text-muted">
+            <div className="rounded-2xl border border-dashed border-slate-200 p-10 text-center text-sm text-muted dark:border-slate-700">
               No products match your filters.
             </div>
           )}
@@ -144,7 +144,7 @@ const Products = () => {
           {!loading && pageItems.length > 0 && view === 'list' && (
             <div className="space-y-4">
               {pageItems.map((product) => (
-                <div key={product.id} className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm">
+                <div key={product.id} className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-dark-surface">
                   <div className="flex flex-col gap-4 md:flex-row md:items-center">
                     <img src={product.images[0]} alt={product.title} className="h-28 w-28 rounded-xl object-cover" />
                     <div className="flex-1">

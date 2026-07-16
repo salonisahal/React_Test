@@ -7,14 +7,14 @@ const CartItemRow = ({ product, quantity }: { product: Product; quantity: number
   const price = product.price * (1 - product.discount / 100)
 
   return (
-    <div className="flex flex-col gap-4 rounded-2xl border border-slate-100 bg-white p-4 shadow-sm md:flex-row md:items-center">
+    <div className="flex flex-col gap-4 rounded-2xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-dark-surface md:flex-row md:items-center">
       <img src={product.images[0]} alt={product.title} className="h-24 w-24 rounded-xl object-cover" />
       <div className="flex-1">
         <p className="text-sm font-semibold text-primary">{product.title}</p>
         <p className="text-xs text-muted">{product.brand}</p>
       </div>
       <div className="flex items-center gap-3">
-        <div className="flex items-center gap-2 rounded-full border border-slate-200 px-3 py-1">
+        <div className="flex items-center gap-2 rounded-full border border-slate-200 px-3 py-1 dark:border-slate-700">
           <button onClick={() => updateQuantity(product.id, quantity - 1)}>
             <Minus className="h-4 w-4 text-muted" />
           </button>

@@ -39,7 +39,7 @@ const Home = () => {
   }, [])
 
   return (
-    <div className="bg-background pb-10">
+    <div className="bg-background pb-10 dark:bg-dark-surface">
       <section className="mx-auto grid max-w-6xl gap-8 px-6 pb-12 pt-10 lg:grid-cols-[1.2fr_0.8fr]">
         <div className="space-y-6">
           <span className="rounded-full bg-accent/10 px-4 py-2 text-xs font-semibold text-accent">
@@ -70,7 +70,7 @@ const Home = () => {
             </div>
           </div>
         </div>
-        <div className="rounded-3xl bg-gradient-to-br from-slate-50 via-white to-orange-50 p-6 shadow-soft">
+        <div className="rounded-3xl bg-gradient-to-br from-slate-50 via-white to-orange-50 p-6 shadow-soft dark:from-slate-900 dark:via-slate-950 dark:to-slate-900">
           <img
             src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80"
             alt="Hero"
@@ -142,7 +142,7 @@ const Home = () => {
                 placeholder="Enter your email"
                 className="w-full bg-transparent px-4 py-2 text-sm text-white placeholder:text-slate-200 focus:outline-none"
               />
-              <button className="rounded-full bg-white px-4 py-2 text-xs font-semibold text-primary">
+              <button className="rounded-full bg-white px-4 py-2 text-xs font-semibold text-slate-900">
                 Subscribe
               </button>
             </div>

@@ -16,3 +16,11 @@ body {
   @apply bg-dark-surface text-slate-100;
 }
 
+.dark .text-primary {
+  @apply text-slate-100;
+}
+
+.dark .text-muted {
+  @apply text-dark-muted;
+}
+

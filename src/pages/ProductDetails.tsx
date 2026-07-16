@@ -94,7 +94,7 @@ const ProductDetails = () => {
             <p className="text-sm font-semibold text-primary">Sizes</p>
             <div className="flex flex-wrap gap-2">
               {product.sizes.map((size) => (
-                <span key={size} className="rounded-full border border-slate-200 px-3 py-1 text-xs text-muted">
+                <span key={size} className="rounded-full border border-slate-200 px-3 py-1 text-xs text-muted dark:border-slate-700">
                   {size}
                 </span>
               ))}
@@ -106,20 +106,20 @@ const ProductDetails = () => {
             <button
               onClick={() => toggle(product.id)}
               className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold ${
-                isSaved(product.id) ? 'border-accent text-accent' : 'border-slate-200 text-muted'
+                isSaved(product.id) ? 'border-accent text-accent' : 'border-slate-200 text-muted dark:border-slate-700'
               }`}
             >
               <Heart className={`h-4 w-4 ${isSaved(product.id) ? 'fill-accent' : ''}`} />
               Wishlist
             </button>
           </div>
-          <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm">
+          <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-dark-surface">
             <div className="flex items-center gap-3 text-sm text-muted">
               <Truck className="h-4 w-4 text-primary" />
               Free delivery by Aug 12 · Ships in 24 hours
             </div>
           </div>
-          <div className="grid gap-4 rounded-2xl border border-slate-100 bg-white p-4 text-sm text-muted shadow-sm">
+          <div className="grid gap-4 rounded-2xl border border-slate-100 bg-white p-4 text-sm text-muted shadow-sm dark:border-slate-800 dark:bg-dark-surface">
             <div className="flex items-center justify-between">
               <span>Availability</span>
               <span className="text-primary">{product.inStock ? 'In stock' : 'Back order'}</span>

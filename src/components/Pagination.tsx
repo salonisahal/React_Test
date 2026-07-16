@@ -15,7 +15,7 @@ const Pagination = ({ page, totalPages, onChange }: PaginationProps) => (
           className={`h-9 w-9 rounded-full text-sm font-semibold transition ${
             current === page
               ? 'bg-primary text-white'
-              : 'border border-slate-200 text-muted hover:border-primary hover:text-primary'
+              : 'border border-slate-200 text-muted hover:border-primary hover:text-primary dark:border-slate-700'
           }`}
         >
           {current}

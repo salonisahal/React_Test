@@ -1,5 +1,5 @@
 const Footer = () => (
-  <footer className="mt-12 border-t border-slate-100 bg-white px-6 py-10 text-sm text-muted">
+  <footer className="mt-12 border-t border-slate-100 bg-white px-6 py-10 text-sm text-muted dark:border-slate-800 dark:bg-dark-surface">
     <div className="mx-auto flex max-w-6xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
       <div>
         <p className="text-base font-semibold text-primary">NovaMarket</p>

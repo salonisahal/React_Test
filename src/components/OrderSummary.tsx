@@ -9,7 +9,7 @@ type OrderSummaryProps = {
 }
 
 const OrderSummary = ({ subtotal, shipping, tax, total, onCheckout }: OrderSummaryProps) => (
-  <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-soft">
+  <div className="rounded-2xl border border-slate-100 bg-white p-5 shadow-soft dark:border-slate-800 dark:bg-dark-surface">
     <h3 className="text-lg font-semibold text-primary">Order summary</h3>
     <div className="mt-4 space-y-2 text-sm text-muted">
       <div className="flex items-center justify-between">

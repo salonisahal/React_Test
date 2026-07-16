@@ -44,14 +44,14 @@ const Cart = () => {
                 <CartItemRow key={item.product.id} product={item.product} quantity={item.quantity} />
               ) : null,
             )}
-            <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm">
+            <div className="rounded-2xl border border-slate-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-dark-surface">
               <p className="text-sm font-semibold text-primary">Promo code</p>
               <div className="mt-3 flex gap-2">
                 <input
                   value={coupon}
                   onChange={(event) => setCoupon(event.target.value)}
                   placeholder="Enter code"
-                  className="flex-1 rounded-full border border-slate-200 px-4 py-2 text-sm"
+                  className="flex-1 rounded-full border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-dark-surface"
                 />
                 <Button variant="outline">Apply</Button>
               </div>
