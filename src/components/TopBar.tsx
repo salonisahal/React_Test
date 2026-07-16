@@ -1,10 +1,8 @@
-import { Moon, Sun, ShoppingCart } from 'lucide-react'
+import { ShoppingCart } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
-import { useTheme } from '../context/ThemeContext'
 import { useCart } from '../context/CartContext'
 
 const TopBar = () => {
-  const { darkMode, toggle } = useTheme()
   const { items } = useCart()
   const navigate = useNavigate()
 
@@ -26,14 +24,6 @@ const TopBar = () => {
               {items.length}
             </span>
           )}
-        </button>
-        <button
-          onClick={toggle}
-          aria-label="Toggle light and dark mode"
-          className="flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-primary dark:border-slate-700"
-        >
-          {darkMode ? <Sun className="h-4 w-4 text-accent" /> : <Moon className="h-4 w-4 text-primary" />}
-          <span>{darkMode ? 'Light' : 'Dark'}</span>
         </button>
       </div>
     </header>
