@@ -47,10 +47,10 @@ const ProductDetails = () => {
   }, [product])
 
   const colorMap: Record<string, string> = {
-    '#0F172A': 'bg-slate-900',
-    '#F97316': 'bg-orange-500',
-    '#94A3B8': 'bg-slate-400',
-    '#F8FAFC': 'bg-slate-50',
+    '#6D28D9': 'bg-purple-700',
+    '#A855F7': 'bg-purple-500',
+    '#C4B5FD': 'bg-violet-300',
+    '#FAF5FF': 'bg-purple-50',
     '#22C55E': 'bg-green-500',
     '#F59E0B': 'bg-amber-500',
   }

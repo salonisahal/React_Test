@@ -15,7 +15,7 @@ const TopBar = () => {
       <div className="flex items-center gap-3">
         <button
           onClick={() => navigate('/cart')}
-          className="relative flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-primary dark:border-slate-700"
+          className="relative flex items-center gap-2 rounded-full border border-purple-100 px-4 py-2 text-sm font-semibold text-primary dark:border-purple-900"
         >
           <ShoppingCart className="h-4 w-4" />
           Cart

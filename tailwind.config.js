@@ -5,16 +5,16 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#0F172A',
+        primary: '#6D28D9',
         surface: '#FFFFFF',
-        muted: '#64748B',
-        accent: '#F97316',
+        muted: '#7C6F91',
+        accent: '#A855F7',
         success: '#22C55E',
         danger: '#EF4444',
         warning: '#F59E0B',
-        background: '#F8FAFC',
-        'dark-surface': '#0B1220',
-        'dark-muted': '#94A3B8',
+        background: '#FAF5FF',
+        'dark-surface': '#1E1233',
+        'dark-muted': '#C4B5FD',
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui'],

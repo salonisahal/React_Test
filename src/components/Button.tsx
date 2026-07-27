@@ -5,10 +5,10 @@ type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
 }
 
 const variants = {
-  primary: 'bg-primary text-white hover:bg-slate-800 dark:hover:bg-slate-700',
+  primary: 'bg-primary text-white hover:bg-purple-800 dark:hover:bg-purple-600',
   outline:
-    'border border-slate-200 text-primary hover:border-primary hover:text-primary dark:border-slate-700 dark:hover:border-accent',
-  ghost: 'text-primary hover:bg-slate-100 dark:hover:bg-slate-800',
+    'border border-purple-100 text-primary hover:border-primary hover:text-primary dark:border-purple-900 dark:hover:border-accent',
+  ghost: 'text-primary hover:bg-purple-50 dark:hover:bg-purple-950',
 }
 
 const Button = ({ variant = 'primary', className = '', ...props }: ButtonProps) => (

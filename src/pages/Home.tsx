@@ -70,7 +70,7 @@ const Home = () => {
             </div>
           </div>
         </div>
-        <div className="rounded-3xl bg-gradient-to-br from-slate-50 via-white to-orange-50 p-6 shadow-soft dark:from-slate-900 dark:via-slate-950 dark:to-slate-900">
+        <div className="rounded-3xl bg-gradient-to-br from-purple-50 via-white to-fuchsia-50 p-6 shadow-soft dark:from-purple-950 dark:via-slate-950 dark:to-fuchsia-950">
           <img
             src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80"
             alt="Hero"

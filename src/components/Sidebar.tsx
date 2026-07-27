@@ -22,7 +22,7 @@ const Sidebar = () => (
             to={item.to}
             className={({ isActive }) =>
               `flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold transition ${
-                isActive ? 'bg-primary text-white' : 'text-muted hover:bg-slate-50 dark:hover:bg-slate-800'
+                isActive ? 'bg-primary text-white' : 'text-muted hover:bg-purple-50 dark:hover:bg-purple-950'
               }`
             }
           >
